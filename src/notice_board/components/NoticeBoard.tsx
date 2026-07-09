@@ -52,6 +52,7 @@ function NoticeBoard() {
                   type="text"
                   placeholder="Descrição do aviso"
                   required
+                  className="h-50"
                 ></Input>
               </div>
             </div>
