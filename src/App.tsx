@@ -1,14 +1,10 @@
 import "./index.css";
-import Content from "./notice_board/components/Content";
-import Footer from "./notice_board/components/Footer";
-import Header from "./notice_board/components/Header";
+import NoticeBoard from "./notice_board/components/NoticeBoard";
 
 function App() {
   return (
     <div className="bg-gray-200 h-screen w-screen">
-      <Header />
-      <Content />
-      <Footer />
+      <NoticeBoard />
     </div>
   );
 }
